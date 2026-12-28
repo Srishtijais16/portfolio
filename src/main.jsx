@@ -18,8 +18,8 @@ function Intro(){
   return <section id="about" className="intro" aria-labelledby="name">
     <div className="intro-copy"><p className="eyebrow">Applied AI &amp; automation</p>
       <h1 id="name">Srishti Jaiswal<span>.</span></h1>
-      <p className="lead">I build AI applications that connect language, images, and everyday workflows.</p>
-      <p className="bio">I studied artificial intelligence and data science at Velammal Engineering College. In February 2027, I’ll start my PGDM at Great Lakes Institute of Management.</p>
+      <p className="lead">I turn AI ideas into tools people can use, inspect, and evaluate.</p>
+      <p className="bio">I built Nova to coordinate calendar and research tasks, and ReviewLens to help reviewers assess product photos. I graduated with honours in Artificial Intelligence and Data Science from Velammal Engineering College and presented research at ICCET 2026. I’ll begin a PGDM at Great Lakes Institute of Management in February 2027.</p>
       <div className="links"><Link href={resume} download>Download résumé</Link><Link href={github}>GitHub</Link><Link href={linkedin}>LinkedIn</Link></div>
     </div>
     <figure className="portrait"><img src="/assets/srishti-jaiswal-profile.jpeg" width="253" height="358" alt="Srishti Jaiswal"/><figcaption><MapPin size={14}/> Chennai, India</figcaption></figure>
@@ -53,7 +53,12 @@ function Background(){
       <div className="row-head"><h3>{e.company}</h3><small>{e.location}</small></div>
       {e.roles.map(([role,date,body])=><div className="role" key={role}><p className="role-name">{role} <span>· {date}</span></p><p>{body}</p></div>)}</article>)}</Section>
     <Section id="education" title="Education"><article className="record"><div className="row-head"><h3>Great Lakes Institute of Management</h3><small>Starts Feb 2027</small></div><p>Post Graduate Diploma in Management (PGDM)</p></article>
-    <article className="record"><div className="row-head"><h3>Velammal Engineering College, Anna University</h3><small>Nov 2022 – May 2026</small></div><p>B.Tech. (Honours) in Artificial Intelligence and Data Science. Honours in Full Stack Development, First Class with Distinction.</p></article></Section>
+    <article className="record"><div className="row-head"><h3>Velammal Engineering College, Anna University</h3><small>Nov 2022 – May 2026</small></div>
+      <p>B.Tech. (Honours) in Artificial Intelligence and Data Science · Honours in Full Stack Development</p>
+      <p>First Class with Distinction · CGPA 8.56/10</p>
+      <p><strong>Relevant coursework</strong> · Machine learning and deep learning, neural networks and natural language processing, information retrieval, data structures and algorithms, database management, cloud computing, and software testing.</p>
+      <p><strong>Activities</strong> · Coders Club member and organizing team member for the Cognebula Symposium.</p>
+    </article></Section>
     <Section id="skills" title="Technical skills"><dl className="skills">
       <dt>Applied AI & vision</dt><dd>LangChain, retrieval-augmented generation, DINOv2, OpenCV, ONNX Runtime, perceptual hashing</dd>
       <dt>Data engineering</dt><dd>Azure Data Factory, Azure Synapse Analytics, SQL, ETL and medallion architecture</dd>
