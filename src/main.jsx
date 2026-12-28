@@ -18,8 +18,11 @@ function Intro(){
   return <section id="about" className="intro" aria-labelledby="name">
     <div className="intro-copy"><p className="eyebrow">Applied AI &amp; automation</p>
       <h1 id="name">Srishti Jaiswal<span>.</span></h1>
-      <p className="lead">I turn AI ideas into tools people can use, inspect, and evaluate.</p>
-      <p className="bio">I built Nova to coordinate calendar and research tasks, and ReviewLens to help reviewers assess product photos. I graduated with honours in Artificial Intelligence and Data Science from Velammal Engineering College and presented research at ICCET 2026. I’ll begin a PGDM at Great Lakes Institute of Management in February 2027.</p>
+      <p className="lead">I like figuring out what software can automate and where a person should make the call.</p>
+      <div className="bio">
+        <p>At Cognizant, I built an Azure pipeline that brought retail data from several sources together for analysis. At Friday Technologies, I worked with clients to turn the steps in their business processes into automated workflows and voice applications.</p>
+        <p>That same interest shapes my projects. I co-developed Nova so someone preparing for a meeting could ask one question and get a briefing with their agenda and relevant papers. With ReviewLens, I used computer vision to compare customer photos with catalog images and give reviewers evidence they could use to make the final decision.</p>
+      </div>
       <div className="links"><Link href={resume} download>Download résumé</Link><Link href={github}>GitHub</Link><Link href={linkedin}>LinkedIn</Link></div>
     </div>
     <figure className="portrait"><img src="/assets/srishti-jaiswal-profile.jpeg" width="253" height="358" alt="Srishti Jaiswal"/><figcaption><MapPin size={14}/> Chennai, India</figcaption></figure>
