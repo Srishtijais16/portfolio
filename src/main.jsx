@@ -5,7 +5,7 @@ import { ArrowDown, ArrowUpRight, ChevronDown, MapPin } from 'lucide-react';
 import { credentials, email, experience, github, linkedin, projects, resume } from './content';
 import './styles.css';
 
-const nav = [['Projects','projects'],['Research','publications'],['Experience','experience'],['Contact','contact']];
+const nav = [['Projects','projects'],['Experience','experience'],['Research','publications'],['Contact','contact']];
 function Link({href,children,download=false}) {
   return <a className="text-link" href={href} download={download || undefined}>{children}{download?<ArrowDown/>:<ArrowUpRight/>}</a>;
 }
@@ -19,7 +19,7 @@ function Intro(){
     <div className="intro-copy"><p className="eyebrow">Applied AI &amp; automation</p>
       <h1 id="name">Srishti Jaiswal<span>.</span></h1>
       <p className="lead">I build AI applications that connect language, images, and everyday workflows.</p>
-      <p className="bio">I’m a Playwright Automation Intern at Cognizant and an online PGDM student at Great Lakes Institute of Management. My recent work explores how a desktop assistant can prepare a briefing and how a vision model can help verify a product photo.</p>
+      <p className="bio">I studied artificial intelligence and data science at Velammal Engineering College. In February 2027, I’ll start my PGDM at Great Lakes Institute of Management.</p>
       <div className="links"><Link href={resume} download>Download résumé</Link><Link href={github}>GitHub</Link><Link href={linkedin}>LinkedIn</Link></div>
     </div>
     <figure className="portrait"><img src="/assets/srishti-jaiswal-profile.jpeg" width="253" height="358" alt="Srishti Jaiswal"/><figcaption><MapPin size={14}/> Chennai, India</figcaption></figure>
@@ -52,18 +52,19 @@ function Background(){
   return <><Section id="experience" title="Experience">{experience.map(e=><article className="record" key={e.company}>
       <div className="row-head"><h3>{e.company}</h3><small>{e.location}</small></div>
       {e.roles.map(([role,date,body])=><div className="role" key={role}><p className="role-name">{role} <span>· {date}</span></p><p>{body}</p></div>)}</article>)}</Section>
-    <Section id="education" title="Education"><article className="record"><div className="row-head"><h3>Great Lakes Institute of Management</h3><small>Dec 2026 – present</small></div><p>Post Graduate Diploma in Management · Online</p></article>
+    <Section id="education" title="Education"><article className="record"><div className="row-head"><h3>Great Lakes Institute of Management</h3><small>Starts Feb 2027</small></div><p>Post Graduate Diploma in Management (PGDM)</p></article>
     <article className="record"><div className="row-head"><h3>Velammal Engineering College, Anna University</h3><small>Nov 2022 – May 2026</small></div><p>B.Tech. (Honours) in Artificial Intelligence and Data Science. Honours in Full Stack Development, First Class with Distinction.</p></article></Section>
     <Section id="skills" title="Technical skills"><dl className="skills">
       <dt>Applied AI & vision</dt><dd>LangChain, retrieval-augmented generation, DINOv2, OpenCV, ONNX Runtime, perceptual hashing</dd>
       <dt>Data engineering</dt><dd>Azure Data Factory, Azure Synapse Analytics, SQL, ETL and medallion architecture</dd>
-      <dt>Applications & testing</dt><dd>Python, FastAPI, React, SQLite, Playwright, n8n, Vapi and Retell</dd></dl></Section>
+      <dt>Applications & automation</dt><dd>Python, FastAPI, React, SQLite, n8n, Vapi and Retell</dd></dl></Section>
+    <Research/>
     <Section id="credentials" title="Selected credentials">{credentials.map(([title,issuer,date,href])=><article className="credential" key={title}><div><h3>{href?<Link href={href}>{title}</Link>:title}</h3><p>{issuer}</p></div><small>{date}</small></article>)}</Section>
     <Section id="achievements" title="Recognition"><p><strong>ALTRUIXX 2K25</strong> · Certificate of Merit, SRM Valliammai Engineering College, 2025.</p><p><strong>National Level Hackathon</strong> · Semifinalist, Saveetha Engineering College, 2024.</p></Section></>;
 }
 function App(){
   return <><a className="skip" href="#main">Skip to content</a><header><div className="wrap mast"><a className="wordmark" href="#about">Srishti Jaiswal</a><nav aria-label="Primary">{nav.map(([label,id])=><a key={id} href={'#'+id}>{label}</a>)}</nav></div></header>
-    <main className="wrap" id="main"><Intro/><Projects/><Research/><Background/>
+    <main className="wrap" id="main"><Intro/><Projects/><Background/>
     <Section id="contact" title="Get in touch"><a className="contact-email" href={'mailto:'+email}>{email}</a><div className="links"><Link href={linkedin}>LinkedIn</Link><Link href={github}>GitHub</Link><Link href={resume} download>Résumé</Link></div></Section></main>
     <footer><div className="wrap"><span>Srishti Jaiswal · Chennai, India</span><a href="#about">Back to top ↑</a></div></footer><Analytics/></>;
 }

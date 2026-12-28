@@ -25,7 +25,6 @@ export const projects = [
 export const experience = [
   {
     company: 'Cognizant', location: 'Chennai, India', roles: [
-      ['Playwright Automation Intern', 'Dec 2026 – present', 'Browser automation and end-to-end testing for web applications using Playwright.'],
       ['Azure Data Engineering Intern', 'Jan – Apr 2026', 'Built a retail ETL pipeline in Azure Data Factory, organizing data from multiple sources into Bronze, Silver, and Gold layers.']
     ]
   },
